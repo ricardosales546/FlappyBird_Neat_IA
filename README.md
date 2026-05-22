@@ -13,6 +13,7 @@ Para isso, integrei o jogo com uma Inteligência Artificial baseada no algoritmo
 Aqui está um trechinho do treinamento rodando na minha máquina. Dá para ver como eles começam meio perdidos na Geração 0 e, com o tempo, vão ficando quase imbatíveis!
 
 ![Gameplay da IA](assets/gameplay.gif)
+
 *Legenda: 100 pássaros tentando sobreviver simultaneamente. Apenas os melhores passam seus "genes" adiante.*
 
 ---
